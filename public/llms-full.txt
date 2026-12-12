@@ -1,0 +1,46 @@
+# IPTV Semestral — Documentação Completa de Contexto
+
+> IPTV Semestral: assinatura de 6 meses (180 dias) com 35.000+ canais ao vivo, filmes, séries, esportes e PPV em 4K H265 por R$170 (R$28,33/mês). Ativação em menos de 5 minutos, suporte humano diário e teste grátis pelo WhatsApp.
+
+## Visão Geral e Fatos Verificáveis
+- **Site oficial:** https://iptvsemestral.site/
+- **Marca / Serviço:** IPTV Semestral
+- **Título principal:** IPTV Semestral — 6 Meses de Streaming 4K Sem Travar por R$170
+- **País / Idioma:** Brasil (pt-BR)
+- **Avaliação:** 4,9/5 baseada em 9.140 avaliações de clientes em planos de longa duração
+- **Atendimento oficial:** WhatsApp +5562982658713
+- **Checkout oficial:** https://cliente.connectword.online/assinar?codigo=PROMO35-M4Z8Q3&ref=iptvsemestral
+
+## Tabela Completa de Planos (BRL)
+Todos os planos incluem exatamente o mesmo catálogo completo (35.000+ canais, filmes, séries, 4K/Full HD/HD/SD, futebol, esportes, desenhos, adulto +18 opcional, legendados e dublados, H265 sem travamentos, M3U/MAG/HLS/MPEGTS/RTMP):
+- **Plano Mensal (30 dias):** R$35 (R$35,00/mês)
+- **Plano Trimestral (90 dias):** R$90 (R$30,00/mês — economia de R$15)
+- **Plano Semestral (180 dias / 6 meses — Destaque):** R$170 (R$28,33/mês — economia de R$40)
+- **Plano Anual (365 dias / 12 meses):** R$280 (R$23,33/mês — economia de R$140)
+
+## Especificações Técnicas e Compatibilidade
+- **Smart TVs:** Samsung (Tizen), LG (webOS), Android TV, Google TV e Roku
+- **Dispositivos:** Amazon Fire TV Stick, TV Box Android, Apple TV, iPhone/iPad (iOS), Smartphones Android, Windows, Mac e receptores MAG
+- **Aplicativos recomendados:** IPTV Smarters Pro, TiviMate, XCIPTV Player, SmartOne, DuplexPlay e VLC
+- **Protocolos suportados:** M3U, Xtream Codes API, MAG, HLS, MPEGTS e RTMP
+- **Compressão de vídeo:** H265 (HEVC) para menor consumo de banda e maior fluidez em 4K UHD
+- **Velocidade recomendada:** 15 Mbps para Full HD, 25 a 30 Mbps para 4K H265 (preferencialmente cabo Ethernet ou Wi-Fi 5 GHz)
+
+## Páginas do Site
+- https://iptvsemestral.site/
+- https://iptvsemestral.site/planos
+- https://iptvsemestral.site/beneficios
+- https://iptvsemestral.site/como-funciona
+- https://iptvsemestral.site/teste
+- https://iptvsemestral.site/faq
+- https://iptvsemestral.site/blog
+- https://iptvsemestral.site/contato
+- https://iptvsemestral.site/politica-de-privacidade
+- https://iptvsemestral.site/termos-de-uso
+
+## Artigos Publicados no Blog
+1. **IPTV Semestral: quanto você economiza em 6 meses de assinatura** (https://iptvsemestral.site/blog/iptv-semestral-economia-real-6-meses) — Comparativo financeiro detalhado entre o plano semestral de R$170 (R$28,33/mês), renovações mensais e TV a cabo + streamings avulsos.
+2. **Como garantir estabilidade e suporte contínuo no seu IPTV de 6 meses** (https://iptvsemestral.site/blog/iptv-6-meses-estabilidade-garantia-suporte) — Infraestrutura H265 redundante, manutenção semanal de catálogo e suporte humano diário durante todos os 180 dias.
+3. **Mensal, Trimestral, Semestral ou Anual: qual plano IPTV escolher?** (https://iptvsemestral.site/blog/comparativo-iptv-mensal-trimestral-semestral-anual) — Guia de decisão entre os quatro ciclos disponíveis com foco no equilíbrio custo-benefício do Semestral.
+4. **Checklist completo: o que avaliar no teste grátis antes do plano semestral** (https://iptvsemestral.site/blog/como-testar-iptv-antes-de-fechar-semestral) — O que inspecionar durante o teste gratuito: zapping, horário de pico, VOD, EPG e suporte.
+5. **Streaming 4K H265 por 6 meses sem travar: guia de rede e Wi-Fi** (https://iptvsemestral.site/blog/iptv-semestral-em-4k-configuracao-h265) — Otimização prática de cabo Ethernet, Wi-Fi 5 GHz, DNS e decodificação por hardware para 4K fluido.
