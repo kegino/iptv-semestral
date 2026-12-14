@@ -17,7 +17,7 @@ export function SiteFooter() {
               height={36}
               loading="lazy"
               decoding="async"
-              className="size-9 rounded-full ring-2 ring-[#2563EB]/40"
+              className="size-9 /40 transition-transform duration-200 hover:scale-105 drop-shadow-sm"
             />
             <span>
               IPTV <span className="text-cyan-400">Semestral</span>

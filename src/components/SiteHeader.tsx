@@ -33,7 +33,7 @@ export function SiteHeader() {
             width={36}
             height={36}
             decoding="async"
-            className="size-9 rounded-full ring-2 ring-[#2563EB]/20"
+            className="size-9 /20 transition-transform duration-200 hover:scale-105 drop-shadow-sm"
           />
           <span className="tracking-tight">
             IPTV <span className="text-[#2563EB]">Semestral</span>
