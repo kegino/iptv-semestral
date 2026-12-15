@@ -22,7 +22,7 @@ const variants = {
   secondary:
     "bg-white text-[#0F172A] border border-[#DCE5F2] hover:bg-slate-50 hover:border-[#2563EB]/40",
   whatsapp:
-    "bg-[#16A34A] text-white shadow-[0_10px_28px_-10px_rgba(22,163,74,0.5)] hover:bg-[#15803D]",
+    "bg-[#15803D] text-white shadow-[0_10px_28px_-10px_rgba(22,163,74,0.5)] hover:bg-[#166534]",
   ghost:
     "text-[#0F172A] hover:bg-slate-100 border border-transparent hover:border-[#DCE5F2]",
   "outline-dark":
